@@ -1,5 +1,7 @@
 # Deploying RoadSOS PK
 
+**Current live deployment:** <https://stately-granita-571e31.netlify.app/> — source at <https://github.com/gHOST0644/roadsos-pk>.
+
 The app is **100% static**: no build step, no server, no environment variables, and no API key required (the Gemini module is optional).
 
 ## Files that must be uploaded

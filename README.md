@@ -2,6 +2,8 @@
 
 **A simple roadside-help app for Pakistan — works offline, no signup, no AI required.**
 
+**Live demo:** <https://stately-granita-571e31.netlify.app/> · **GitHub:** <https://github.com/gHOST0644/roadsos-pk>
+
 A stranded driver picks what went wrong, how urgent it is, and where they are. The app instantly shows a repair estimate (time + PKR range), nearby helper services, a Drop/Pick ride option when needed, and a ready-to-send dispatch message.
 
 > This is a **deterministic, single-page app**: a small lookup table drives all estimates, so it works offline and demos in seconds. An optional Gemini module adds AI reports only when you supply a key.
