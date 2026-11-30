@@ -1,0 +1,19 @@
+# OS and editor files
+.DS_Store
+Thumbs.db
+*.swp
+
+# Microsoft Office lock files
+~$*
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# Local secrets
+.env
+*.key
+
+# Temporary files
+*.tmp
