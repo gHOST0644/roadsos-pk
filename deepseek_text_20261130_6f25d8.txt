@@ -1,0 +1,21 @@
+
+---
+
+#### File 3: `PITCH_SCRIPT.md`
+```markdown
+# 30-Second Judge Pitch
+
+**[Slide 1: Title]**
+"Hi judges. We are Team [Name]. We built **RoadSOS PK** for the Best Use of Gemini API."
+
+**[Slide 2: The Problem]**
+"Right now, if your car breaks down on the Motorway and you're in a hurry, you're stuck. You don't know a mechanic, the cost, or how long it will take. You have no way to get a ride."
+
+**[Slide 3: The Demo (WHO4 Factor)]**
+"Watch this. I take a photo of a flat tire. I select 'Emergency'. I press Get Help. *(Wait 3 seconds)*. In three seconds, Gemini's vision model identified the issue, rated it a 3/10 severity, estimated 30 minutes and 1500-2500 PKR, and generated a dispatch summary. It also recommended a Drop/Pick ride so the user can leave immediately."
+
+**[Slide 4: Meaningful Integration]**
+"This isn't a generic chatbot. Without Gemini's multimodal vision and reasoning, this app is just a form. Gemini is the brain, the mechanic, and the dispatcher."
+
+**[Slide 5: Closing]**
+"RoadSOS PK turns every stranded driver into a dispatched priority. Thank you."
